@@ -1,0 +1,4 @@
+# Install required libraries
+streamlit
+pandas
+openpyxl
